@@ -1,0 +1,192 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --desk-bg: #f3ece4;
+    --desk-surface: #faf6f1;
+    --ink-primary: #362b28;
+    --ink-secondary: #6e5f5b;
+    --accent-rose: #a85d6b;
+    --accent-lavender: #7b6992;
+  }
+
+  html,
+  body {
+    height: 100%;
+    background-color: var(--desk-bg);
+    color: var(--ink-primary);
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-hand-caveat {
+  font-family: "Caveat", cursive;
+}
+
+.font-hand-patrick {
+  font-family: "Patrick Hand", cursive;
+}
+
+.font-hand-homemade {
+  font-family: "Homemade Apple", cursive;
+}
+
+.font-hand-indie {
+  font-family: "Indie Flower", cursive;
+}
+
+.font-hand-lora {
+  font-family: "Lora", Georgia, serif;
+}
+
+/* Soft desk mat subtle weave */
+.desk-backdrop {
+  background-color: #f2ebe3;
+  background-image:
+    radial-gradient(at 18% 12%, rgba(244, 219, 224, 0.45) 0px, transparent 50%),
+    radial-gradient(at 85% 22%, rgba(227, 219, 240, 0.45) 0px, transparent 52%),
+    radial-gradient(at 50% 90%, rgba(235, 223, 207, 0.55) 0px, transparent 55%);
+}
+
+/* Tactile Paper Surfaces */
+.paper-cream {
+  background-color: #fdfaf5;
+  background-image: radial-gradient(rgba(140, 118, 98, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.paper-lined {
+  background-color: #fdf9f2;
+  background-image:
+    linear-gradient(90deg, transparent 58px, rgba(218, 152, 162, 0.35) 58px, rgba(218, 152, 162, 0.35) 59px, transparent 59px),
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 35px,
+      rgba(167, 151, 138, 0.24) 35px,
+      rgba(167, 151, 138, 0.24) 36px
+    );
+  background-position: 0 18px;
+}
+
+.paper-dotted {
+  background-color: #fcf8f3;
+  background-image: radial-gradient(rgba(142, 124, 114, 0.3) 1.15px, transparent 1.15px);
+  background-size: 24px 24px;
+}
+
+.paper-grid {
+  background-color: #fdfbf8;
+  background-image:
+    linear-gradient(to right, rgba(188, 173, 198, 0.2) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(188, 173, 198, 0.2) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+.paper-parchment {
+  background-color: #f3e8d6;
+  background-image:
+    radial-gradient(circle at 20% 25%, rgba(214, 188, 156, 0.26) 0%, transparent 55%),
+    radial-gradient(circle at 80% 75%, rgba(196, 166, 132, 0.22) 0%, transparent 50%),
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 35px,
+      rgba(158, 132, 102, 0.14) 35px,
+      rgba(158, 132, 102, 0.14) 36px
+    );
+}
+
+.paper-blush {
+  background-color: #fdf3f4;
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(236, 184, 195, 0.25) 0%, transparent 40%),
+    radial-gradient(circle at 88% 92%, rgba(236, 184, 195, 0.22) 0%, transparent 45%),
+    radial-gradient(rgba(202, 145, 158, 0.18) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 26px 26px;
+}
+
+.paper-lavender {
+  background-color: #f7f4fb;
+  background-image:
+    radial-gradient(circle at 88% 12%, rgba(203, 189, 227, 0.3) 0%, transparent 42%),
+    radial-gradient(circle at 14% 86%, rgba(203, 189, 227, 0.24) 0%, transparent 45%),
+    radial-gradient(rgba(150, 134, 179, 0.18) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 26px 26px;
+}
+
+/* Realistic journal sheet depth + binding edge */
+.journal-sheet-shadow {
+  box-shadow:
+    0 1px 2px rgba(72, 54, 46, 0.06),
+    0 10px 28px -6px rgba(72, 54, 46, 0.12),
+    0 24px 48px -12px rgba(72, 54, 46, 0.08),
+    inset 18px 0 28px -22px rgba(96, 74, 62, 0.16);
+}
+
+/* Die-cut sticker shadow */
+.sticker-drop {
+  filter: drop-shadow(0 2px 3px rgba(68, 50, 44, 0.16)) drop-shadow(0 1px 1px rgba(68, 50, 44, 0.08));
+}
+
+/* Washi tape torn jagged ends */
+.washi-torn-edges {
+  clip-path: polygon(
+    0% 6%,
+    2% 0%,
+    1% 18%,
+    3% 34%,
+    0% 52%,
+    2.5% 70%,
+    0.5% 86%,
+    2% 100%,
+    98% 100%,
+    99.5% 84%,
+    97.5% 68%,
+    100% 50%,
+    97% 32%,
+    99% 16%,
+    97.5% 0%,
+    1.5% 0%
+  );
+}
+
+/* Scalloped Polaroid edge subtle decoration */
+.polaroid-shadow {
+  box-shadow:
+    0 4px 14px -2px rgba(66, 48, 42, 0.16),
+    0 1px 3px rgba(66, 48, 42, 0.08);
+}
+
+/* Subtle custom scrollbars for stationery drawers */
+.stationery-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.stationery-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.stationery-scroll::-webkit-scrollbar-thumb {
+  background: rgba(154, 134, 126, 0.28);
+  border-radius: 9999px;
+}
+
+.stationery-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(154, 134, 126, 0.48);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .desk-backdrop {
+    background: white !important;
+  }
+}
